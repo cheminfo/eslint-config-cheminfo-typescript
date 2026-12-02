@@ -1,5 +1,13 @@
 # Changelog
 
+## [23.0.1](https://github.com/cheminfo/eslint-config-cheminfo-typescript/compare/v23.0.0...v23.0.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* disable `@typescript-eslint/prefer-for-of` ([#84](https://github.com/cheminfo/eslint-config-cheminfo-typescript/issues/84)) ([2230659](https://github.com/cheminfo/eslint-config-cheminfo-typescript/commit/2230659ace9fb01de308243529708d5dd8cfc37c))
+* **import:** explicitly setup TS resolver ([#87](https://github.com/cheminfo/eslint-config-cheminfo-typescript/issues/87)) ([eb02775](https://github.com/cheminfo/eslint-config-cheminfo-typescript/commit/eb0277552e2368ee21d3639c7715ed32ef9b15e7))
+
 ## [23.0.0](https://github.com/cheminfo/eslint-config-cheminfo-typescript/compare/v22.1.0...v23.0.0) (2026-09-14)
 
 
