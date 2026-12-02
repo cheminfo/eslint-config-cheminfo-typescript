@@ -1,6 +1,6 @@
 {
   "name": "eslint-config-cheminfo-typescript",
-  "version": "22.1.0",
+  "version": "23.0.0",
   "description": "Shared ESLint config for TypeScript projects",
   "type": "module",
   "exports": {
@@ -33,17 +33,18 @@
   },
   "homepage": "https://github.com/cheminfo/eslint-config-cheminfo-typescript#readme",
   "dependencies": {
-    "eslint-config-cheminfo": "^18.1.0",
-    "typescript-eslint": "^8.61.0"
+    "eslint-config-cheminfo": "^19.7.0",
+    "eslint-import-resolver-typescript": "^4.4.5",
+    "typescript-eslint": "^8.74.0"
   },
   "peerDependencies": {
-    "eslint": "^9.39.1",
+    "eslint": "^10.10.0",
     "typescript": ">=5.7.3"
   },
   "devDependencies": {
-    "cheminfo-types": "^1.15.0",
-    "eslint": "9.39.1",
-    "prettier": "^3.8.4",
-    "typescript": "5.7.3"
+    "cheminfo-types": "^1.16.0",
+    "eslint": "10.10.0",
+    "prettier": "^3.10.1",
+    "typescript": "6.0.3"
   }
 }
